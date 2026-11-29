@@ -1,0 +1,38 @@
+SM-Tools Free Software License
+Smart Mains Ltd., 2026
+
+This license applies to the programs of Smart Mains Ltd. published in this repository and its releases
+(SM CoE Bench, SM CoE Studio and later programs, the "Software"), together with their documents.
+
+1. Ownership. The Software is the property of Smart Mains Ltd. and is protected by copyright law. It is licensed,
+   not sold. All rights not granted here stay with Smart Mains Ltd.
+
+2. Free use. You may install and use the Software free of charge, for any purpose, private or commercial,
+   on any number of computers.
+
+3. Passing on. You may copy the Software and pass it on to others free of charge, provided that it is unchanged,
+   complete, and passed on together with this license. You may not sell the Software, charge for it, or include it
+   in a product or a service that is sold.
+
+4. Not allowed. You may not change, translate, decompile, disassemble or otherwise reverse engineer the Software,
+   except where the law allows it in spite of this term. You may not remove or change the notices of Smart Mains Ltd.
+   in the Software.
+
+5. Third party components. The Software contains components of other authors under their own licenses
+   (THIRD_PARTY_NOTICES.txt). Those licenses apply to those components and are not limited by this license.
+   EtherCAT(R) is a registered trademark and patented technology, licensed by Beckhoff Automation GmbH, Germany.
+
+6. No warranty. The Software is provided "as is", without warranty of any kind, express or implied, including the
+   warranties of merchantability, fitness for a particular purpose and non-infringement. You use the Software at
+   your own risk, in particular when it writes to a device (object dictionary, SII EEPROM, registers).
+
+7. Limitation of liability. In no event is Smart Mains Ltd. liable for any damages, direct or indirect, including
+   loss of data, loss of profit or damage to equipment, arising from the use of the Software or the inability to use
+   it, as far as the law allows.
+
+8. End. This license ends when you break its terms; you then stop using the Software and delete all copies.
+
+9. Updates. Smart Mains Ltd. may publish new versions of the Software and of this license. A new version of the
+   Software comes with the license in its release.
+
+Contact: Smart Mains Ltd., https://www.smart-mains.com
